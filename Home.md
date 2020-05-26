@@ -1,1 +1,1 @@
-aaa
+[Recruit](https://github.com/slippStudy/franchise/wiki/Recruit)
