@@ -1,15 +1,18 @@
+가입 하지 않아도 기능을 사용하게 한다. 
+
 User는 가입하지 않고도 Recruit 의 Owner가 될 수 있다.
 
 User는 가입하지 않고도 Recruit 를 만들 수 있다.
+
+
+Owner 만 접근 가능한 링크를 통해 Recruit 를 관리 할 수 있다.
+
 
 User는 Recruit 를 시작 한다. 
 
 User는 Recruit 를 마감 한다.
 
 User 는 이메일을 가지고 있다. 
-
-
-
 
 
 
