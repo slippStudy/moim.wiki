@@ -8,7 +8,7 @@ Owner 만 접근 가능한 링크를 통해 Recruit 를 관리 할 수 있다.
 
 User는 Recruit 를 시작 한다. 
 
-Recruit 가 시작 되면 접근 가능한 링크가 생성 된다. 
+Recruit 가 시작 되면 모집에 접근 가능한 링크가 생성 된다. 
 
 
 User는 Recruit 를 마감 한다.
