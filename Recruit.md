@@ -1,5 +1,25 @@
 User는 가입하지 않고도 Recruit 의 Owner가 될 수 있다.
 
+User는 가입하지 않고도 Recruit 를 만들 수 있다.
+
 User는 Recruit 를 시작 한다. 
 
-User는 Recurit 를 마감 한다.
+User는 Recruit 를 마감 한다.
+
+User 는 이메일을 가지고 있다. 
+
+
+
+
+
+
+
+User 란?
+
+여기서 User 란 Recruit 를 만들 수 있고 참여 할 수 있는 사람을 말한다.
+
+참여의 정의
+
+User 의 식별성 ? 
+
+Recruit 란? 
