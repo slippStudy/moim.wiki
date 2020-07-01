@@ -24,7 +24,7 @@
 
 * Application 확인 할 수 있다.
 
-* Recruit가 마감하면 Application 승인한다.
+* Recruit가 마감되면 Application 승인한다.
 
 
 **Application Form**: Owner가 등록한 질의 항목으로 구성된 신청 양식
