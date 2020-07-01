@@ -18,7 +18,9 @@
 
 * Recruit를 마감한다.
 
-* Recruit가 시작되기 전에 `Application Form`를 Recruit 시작 전에 Edit 할수 한다.
+* Recruit가 생성되면 `Application Form`를 Edit 할 수 있다.
+
+* Recruit가 시작되면 `Application Form`를 Edit 할 수 없다.
 
 * Application를 확인하고 승인한다.
 
