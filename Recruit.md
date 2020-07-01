@@ -22,7 +22,9 @@
 
 * Recruit가 시작되면 `Application Form`를 Edit 할 수 없다.
 
-* Application를 확인하고 승인한다.
+* Application 확인 할 수 있다.
+
+* Recruit가 마감하면 Application 승인한다.
 
 
 **Application Form**: Owner가 등록한 질의 항목으로 구성된 신청 양식
