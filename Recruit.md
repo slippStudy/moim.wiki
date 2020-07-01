@@ -7,11 +7,9 @@
 
 **User**: Moim의 Recruit를 사용할 수 있는 모든 사람들
 
-* Recruit가 시작되면 `Application Form`을 Submit 한다. 
+* Recruit가 시작되면 `Application Form`을 Submit 할 수 있다.
 
 * Recruit가 마감되면 `Application Form`을 Submit 할 수 없다. 
-
-* User 는 이메일을 가지고 있다. 
 
 
 **Owner**: Recruit를 만든 User
@@ -34,6 +32,8 @@
 **Participants**: Recruit 참여자
 
 ---
+
+모든 User의 식별은 이메일로 한다.
 
 Recruit 가 시작되면 모집에 접근 가능한 링크가 생성 된다. 
 
