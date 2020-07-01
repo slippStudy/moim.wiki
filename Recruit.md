@@ -1,22 +1,47 @@
-User는 moim 서비스에 가입 하지 않아도 Recruit에 참여하는 기능을 사용할 수 있다.
+Recruit: 모집.
 
-User는 회원 가입하지 않고도 Recruit 의 Owner가 될 수 있다.
+* Recruit의 Description은 제목과 마감일시를 가진다.
 
-User는 회원 가입하지 않고도 Recruit 를 만들 수 있다.
+* Recruit가 시작되면, User는 Recruit을 신청할 수 있다.
 
-User는 Recruit에 참여할 수 있다.
+* Recruit가 마감되면, User는 Recruit을 신청할 수 없다.
 
-Owner 는 Recruit 를 만들때 User가 Owner가 된다.
 
-Owner만 접근 가능한 링크를 통해 Recruit 를 관리 할 수 있다.
+User: Moim의 Recruit를 사용할 수 있는 모든 사람들
 
-Owner만 Recruit 에 대한 신청서를 Edit 할 수 있다. 
+Owner: Recruit를 만든 User
+
+applicationForm: Owner가 등록한 질의 항목으로 구성된 양식
+
+application: 신청자에 의해서 채워진 신청양식
+
+applicant(신청자): Recruit에 신청한 User 
+
+participants(참여자): Owner에 의해서 승인된 applicant
+
+
+---
+Actor + Behavior
+---
+
+Owner는 Recruit를 시작할 수 있다.
+
+Owner는 Recruit를 마감할 수 있다.
+
+Owner가 질의항목을 만들고, User가 질의항목을 작성한다.
+
+Owner는 신청서를 Recruit 시작 전에 Edit 할 수 있다. 
 
 Owner만 Recruit 의 마감 정책을 신청 할 수 있다.
 
 Owner는 Recruit 를 시작 한다.
 
-Recruit 가 시작되면 모집에 접근 가능한 링크가 생성 된다. 
+
+
+
+User는 신청서를 작성하여 Recruit에 신청한다.
+
+User는 신청양식 작성해 Recruit를 생성한다.
 
 User는 Recruit 가 시작되면 신청서 링크를 공유 할 수 있다.
 
@@ -25,6 +50,8 @@ User는 신청서를 작성하여 제출 할 수 있다.
 User는 Recruit 를 마감 한다. > Owner는 Recruit를 마감 한다.
 
 User 는 이메일을 가지고 있다. 
+
+Recruit 가 시작되면 모집에 접근 가능한 링크가 생성 된다. 
 
 
 
