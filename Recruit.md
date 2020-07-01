@@ -2,8 +2,11 @@
 
 **Recruit**: 모집.
 
+* User는 중복으로 신청할 수 없다.
+
 * 마감일시에 마감된다.
 
+* Recruit는 모집인원을 제한할 수 있다.
 
 **User**: Moim의 Recruit를 사용할 수 있는 모든 사람들
 
@@ -35,11 +38,15 @@
 
 **Participants**: Recruit 참여자
 
+
+
 ---
 
-모든 User의 식별은 이메일로 한다.
+**Application form URL**: User가 Recruit에 신청하기 위한 URL으로 Recruit 시작시 생성된다. 
 
-Recruit 가 시작되면 모집에 접근 가능한 링크가 생성 된다. 
+**Managed URL**:  Owner가 Recruit를 관리하기 위한 URL으로 Recruit 생성시 만들어진다.
 
-User는 Recruit 가 시작되면 신청서 링크를 공유 할 수 있다.
+모든 URL은 Shortcut 으로 생성된다.
+
+User의 식별은 이메일로 한다.
 
