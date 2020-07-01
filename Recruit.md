@@ -44,9 +44,12 @@
 
 **Application form URL**: User가 Recruit에 신청하기 위한 URL으로 Recruit 시작시 생성된다. 
 
-**Managed URL**:  Owner가 Recruit를 관리하기 위한 URL으로 Recruit 생성시 만들어진다.
+**Managed URL**: Owner가 Recruit를 관리하기 위한 URL으로 Recruit 생성시 만들어진다.
+
+* Managed URL은 인증이 필요하다.
 
 모든 URL은 Shortcut 으로 생성된다.
+
 
 User의 식별은 이메일로 한다.
 
